@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Dashboard from './components/Dashboard';
-import IdeaSubmission from './components/IdeaSubmission';
-import PredictionResults from './components/PredictionResults';
-import Collaboration from './components/Collaboration';
-import Login from './components/Login';
-import Register from './components/Register';
+import Dashboard from './Dashboard';
+import IdeaSubmission from './IdeaSubmission';
+import PredictionResults from './PredictionResults';
+import Collaboration from './Collaboration';
+import Login from './Login';
+import Register from './Register';
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
